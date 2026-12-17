@@ -15,5 +15,6 @@ public:
 private:
     std::optional<Bid> parseBid(const std::string& text) const;
     std::optional<Card> parseCard(const std::string& text) const;
+    void showHandStrength(const Hand& hand) const; 
 };
  
